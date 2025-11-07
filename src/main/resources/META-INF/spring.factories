@@ -1,0 +1,1 @@
+org.springframework.boot.env.EnvironmentPostProcessor=com.hotel_management.backend.config.DotenvLoader
